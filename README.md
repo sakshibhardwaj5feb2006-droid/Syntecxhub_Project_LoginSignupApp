@@ -65,17 +65,10 @@ app/
 4. Add your own `google-services.json`.
 5. Run the application on an emulator or Android device.
 
-## 📷 Screenshots
-
-Add screenshots of:
-- Login Screen
-- Signup Screen
-- Forgot Password Screen
-- Profile Screen
 
 ## 👩‍💻 Developed By
 
-**Sakshi Bhardwaj**
+**Sakshi Kumari**
 
 ## 📄 Internship
 
